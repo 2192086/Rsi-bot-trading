@@ -1,0 +1,1 @@
+# RSI-bot-trading
